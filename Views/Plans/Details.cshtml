@@ -1,0 +1,28 @@
+﻿@model PowerFitness.Models.Plan
+@{
+    ViewData["Title"] = "Plans";
+}
+<div class="card p-4 mt-5">
+
+    <h2>@Model.Name</h2>
+
+    <p>Price: @Model.Price EGP</p>
+
+    <p>Duration: @Model.DurationInDays Days</p>
+
+    <p>@Model.Description</p>
+
+    @if (Model.isActive)
+    {
+        <span class="badge bg-success">
+            Active
+        </span>
+    }
+    else
+    {
+        <span class="badge bg-danger">
+            Inactive
+        </span>
+    }
+
+</div>

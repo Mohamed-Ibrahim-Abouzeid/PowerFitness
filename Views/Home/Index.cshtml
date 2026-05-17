@@ -1,0 +1,35 @@
+﻿@{
+    ViewData["Title"] = "Home";
+}
+
+<div class="container mt-5 text-center">
+
+    <h1 class="display-4 fw-bold">
+        Welcome to <span class="text-primary-color">PowerFitness</span>
+    </h1>
+
+    <p class="lead mt-3">
+        Push harder, go further. Your fitness journey starts today!
+    </p>
+
+    <div class="mt-4">
+
+        <a asp-controller="Plans"
+               asp-action="Index"
+               class="btn btn-primary btn-lg me-2">
+
+            View Plans
+
+        </a>
+
+        <a asp-controller="Members"
+               asp-action="Index"
+               class="btn btn-outline-dark btn-lg">
+
+            Join Now
+
+        </a>
+
+    </div>
+
+</div>
